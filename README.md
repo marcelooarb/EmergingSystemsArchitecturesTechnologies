@@ -2,31 +2,29 @@
 
 ## Project Overview
 
-For this project, I developed a smart thermostat prototype using a Raspberry Pi 4. The system uses an AHT20 temperature sensor, an LCD, three push buttons, and two LEDs to simulate heating and cooling. The thermostat can switch between off, heat, and cool modes, and the user can adjust the desired temperature using the buttons. It sends the current temperature, setpoint, and operating mode to a simulated server through UART communication.
-
-The goal was to build a working embedded system that combines hardware and software to control a thermostat.
+For my final project, I built a smart thermostat using a Raspberry Pi 4. I connected a temperature sensor, an LCD screen, three buttons, and two LEDs. The thermostat can switch between off, heat, and cool modes, and the buttons let me adjust the temperature setting. It also sends information to a simulated server using UART communication.
 
 ## Reflection
 
 ### What did you do particularly well?
 
-I did well connecting the different hardware components and getting them to work together. This was my first time assembling and programming a Raspberry Pi circuit. I was especially happy when I got the temperature sensor, LCD, buttons, and LEDs working together with the state machine. I also successfully tested UART communication between the thermostat and the simulated server.
+I think I did a good job putting everything together and getting it to work. This was my first time working with a Raspberry Pi, so seeing all the components working together was a big accomplishment for me.
 
 ### Where could you improve?
 
-I could troubleshoot hardware connections more efficiently. Some of the challenges I faced involved wiring components correctly and making sure the GPIO pins matched the Python code. I would also like to add button debouncing and better error handling to make the thermostat more reliable.
+I could definitely improve at wiring and troubleshooting hardware. Some of the connections were confusing at first, especially making sure the buttons were connected to the correct GPIO pins. I got better at it as I worked through the project.
 
 ### What tools and resources are you adding to your support network?
 
-This course helped me become more comfortable using Raspberry Pi, Python, Ubuntu Server, SSH, GPIO Zero, and hardware documentation. I also gained experience working with I2C and UART communication. These tools and resources will be useful when I work on other embedded systems or IoT projects.
+I learned how to use Raspberry Pi, Python, Ubuntu Server, SSH, and GPIO Zero. I also got more comfortable following hardware documentation and testing different components.
 
-### What skills from this project will be transferable to other projects or coursework?
+### What skills from this project will be useful in the future?
 
-The most valuable skills I gained were troubleshooting, integrating hardware and software, and understanding how different components communicate. I also learned how to use state machines to manage system behavior. These skills can apply to other programming courses, embedded systems projects, and IoT applications.
+I learned a lot about troubleshooting and how hardware and software work together. I also got experience using state machines and working with I2C and UART communication. I think these skills will help me in future classes and projects.
 
 ### How did you make this project maintainable, readable, and adaptable?
 
-I organized the Python program into functions and classes to separate the thermostat's responsibilities. I used comments and descriptive names to make the code easier to understand. The state machine separates the operating modes, which makes it easier to modify the system or add features later. Keeping the code organized also helped me troubleshoot problems during development.
+I kept the code organized using functions, classes, and comments. Having different functions for the buttons, LEDs, and display made it easier to understand the program and fix problems when something wasn't working.
 
 ## Project Artifacts
 
