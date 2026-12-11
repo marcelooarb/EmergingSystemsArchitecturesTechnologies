@@ -28,9 +28,9 @@ I kept the code organized using functions, classes, and comments. Having differe
 
 ## Project Artifacts
 
-- [Thermostat.py](Project7/Thermostat.py) controls the thermostat prototype.
-- [CS350_Final_Report_Formatted.docx](Project7/CS350_Final_Report_Formatted.docx) compares Raspberry Pi, Microchip, and NXP hardware and recommends an architecture for a production thermostat.
-- [ThermostatProjectDiagram.pdf](Project7/ThermostatProjectDiagram.pdf) shows the prototype wiring.
+- [Thermostat.py](Thermostat.py) controls the thermostat prototype.
+- [CS350_Final_Report_Formatted.docx](CS350_Final_Report_Formatted.docx) compares Raspberry Pi, Microchip, and NXP hardware and recommends an architecture for a production thermostat.
+- [ThermostatProjectDiagram.pdf](ThermostatProjectDiagram.pdf) shows the prototype wiring.
 
 ## AI Assistance Acknowledgment
 
