@@ -1,5 +1,3 @@
-# CS-350 — Emerging Systems Architectures and Technologies
-
 ## Project Overview
 
 For my final project, I built a smart thermostat using a Raspberry Pi 4. I connected a temperature sensor, an LCD screen, three buttons, and two LEDs. The thermostat can switch between off, heat, and cool modes, and the buttons let me adjust the temperature setting. It also sends information to a simulated server using UART communication.
@@ -25,13 +23,3 @@ I learned a lot about troubleshooting and how hardware and software work togethe
 ### How did you make this project maintainable, readable, and adaptable?
 
 I kept the code organized using functions, classes, and comments. Having different functions for the buttons, LEDs, and display made it easier to understand the program and fix problems when something wasn't working.
-
-## Project Artifacts
-
-- [Thermostat.py](Thermostat.py) controls the thermostat prototype.
-- [CS350_Final_Report_Formatted.docx](CS350_Final_Report_Formatted.docx) compares Raspberry Pi, Microchip, and NXP hardware and recommends an architecture for a production thermostat.
-- [ThermostatProjectDiagram.pdf](ThermostatProjectDiagram.pdf) shows the prototype wiring.
-
-## AI Assistance Acknowledgment
-
-I used ChatGPT to help organize and revise portions of my project documentation, including this journal, and to troubleshoot code. I reviewed the material and tested the final implementation on my Raspberry Pi.
